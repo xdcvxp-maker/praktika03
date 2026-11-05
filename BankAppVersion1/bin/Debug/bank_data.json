@@ -1,0 +1,45 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="Calculations" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Calculations">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ID" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="1" type="xs:int" minOccurs="0" />
+                <xs:element name="SumVal" type="xs:double" minOccurs="0" />
+                <xs:element name="RateVal" type="xs:double" minOccurs="0" />
+                <xs:element name="ResultVal" type="xs:double" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Calculations>
+    <ID>1</ID>
+    <SumVal>1111</SumVal>
+    <RateVal>111</RateVal>
+    <ResultVal>2344.21</ResultVal>
+  </Calculations>
+  <Calculations>
+    <ID>2</ID>
+    <SumVal>123</SumVal>
+    <RateVal>123</RateVal>
+    <ResultVal>274.29</ResultVal>
+  </Calculations>
+  <Calculations>
+    <ID>3</ID>
+    <SumVal>111</SumVal>
+    <RateVal>111</RateVal>
+    <ResultVal>234.21</ResultVal>
+  </Calculations>
+  <Calculations>
+    <ID>4</ID>
+    <SumVal>300</SumVal>
+    <RateVal>20</RateVal>
+    <ResultVal>360</ResultVal>
+  </Calculations>
+</NewDataSet>
